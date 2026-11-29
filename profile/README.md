@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/streetfood-logo.png" alt="StreetFood Collection" width="420">
+</p>
+
 <h1 align="center">StreetFood Collection</h1>
 <h3 align="center">One World. Many Flavors.</h3>
 <p align="center"><em>Bringing the flavors, colors and cultures of the world's streets to Minecraft.</em></p>
