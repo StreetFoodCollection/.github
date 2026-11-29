@@ -5,7 +5,12 @@
 <h1 align="center">StreetFood Collection</h1>
 <h3 align="center">One World. Many Flavors.</h3>
 <p align="center"><em>Bringing the flavors, colors and cultures of the world's streets to Minecraft.</em></p>
-<p align="center"><strong>Minecraft Java Edition · 1.21.1 · Fabric & NeoForge · In Development</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Minecraft%20Java-1.21.1-478B35?style=flat" alt="Minecraft Java 1.21.1">
+  <img src="https://img.shields.io/badge/Target%20loader-Fabric-95846A?style=flat" alt="Target loader: Fabric">
+  <img src="https://img.shields.io/badge/Target%20loader-NeoForge-D77C36?style=flat" alt="Target loader: NeoForge">
+  <img src="https://img.shields.io/badge/Status-In%20Development-3178B5?style=flat" alt="In development">
+</p>
 
 ---
 
