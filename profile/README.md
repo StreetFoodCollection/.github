@@ -18,11 +18,25 @@
 
 StreetFood Collection is a modular Minecraft mod series inspired by street food cultures around the world. Grow ingredients, prepare regional dishes, discover refreshing drinks and build vibrant street food markets.
 
-| Project | Discover | Status |
-| --- | --- | --- |
-| [StreetFood: Core](https://github.com/StreetFoodCollection/streetfood-core) | Shared crops, ingredients, cooking equipment and gameplay foundations. | In development |
-| [StreetFood: Mexico](https://github.com/StreetFoodCollection/streetfood-mexico) | A culinary adventure inspired by Mexican street food. | In development |
-| Future destinations | More countries, cultures and flavors. | Planned |
+<table>
+  <tr>
+    <td width="210" align="center">
+      <a href="https://github.com/StreetFoodCollection/streetfood-mexico"><img src="StreetFood%20-%20Mexico.png" alt="StreetFood: Mexico" width="190"></a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/StreetFoodCollection/streetfood-mexico">StreetFood: Mexico</a></h3>
+      Discover the vibrant flavors of Mexican street food, from tacos al Pastor to elote. Explore regional ingredients, cooking traditions and colorful street food markets.
+      <p><em>In development</em></p>
+      <a href="https://github.com/StreetFoodCollection/streetfood-mexico">Explore the project →</a>
+    </td>
+  </tr>
+</table>
+
+### Shared foundation
+
+[**StreetFood: Core**](https://github.com/StreetFoodCollection/streetfood-core) — the shared library providing crops, ingredients, cooking equipment and gameplay foundations for regional expansions. *In development.*
+
+**More destinations are planned.** New countries, cultures and flavors will join the collection as it grows.
 
 ## 🍳 More Than Just Food
 
