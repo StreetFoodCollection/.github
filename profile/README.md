@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/streetfood-logo.png" alt="StreetFood Collection" width="420">
+  <img src="StreetFood.png" alt="StreetFood Collection" width="420">
 </p>
 
 <h1 align="center">StreetFood Collection</h1>
