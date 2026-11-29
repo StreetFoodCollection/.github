@@ -2,8 +2,7 @@
   <img src="StreetFood.png" alt="StreetFood Collection" width="420">
 </p>
 
-<h1 align="center">StreetFood Collection</h1>
-<h3 align="center">One World. Many Flavors.</h3>
+<h2 align="center">One World. Many Flavors.</h2>
 <p align="center"><em>Bringing the flavors, colors and cultures of the world's streets to Minecraft.</em></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft%20Java-1.21.1-478B35?style=flat" alt="Minecraft Java 1.21.1">
