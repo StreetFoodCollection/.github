@@ -10,8 +10,8 @@ StreetFood Collection is a modular Minecraft mod series inspired by street food 
 ## Explore the collection
 
 <table>
-<tr><td width="28%"><img src="presentation/core-logo.png" alt="Core" width="180"></td><td><h3>StreetFood: Core</h3>Shared crops, ingredients and eight cooking devices.<br><strong>1.0.0 — final release preparation</strong></td></tr>
-<tr><td><img src="presentation/mexico-logo.png" alt="Mexico" width="180"></td><td><h3>StreetFood: Mexico</h3>Five dishes, two drinks, regional equipment, outfits and colorful market decorations.<br><strong>1.0.0 — final release preparation</strong></td></tr>
+<tr><td width="28%"><img src="presentation/core-logo.png" alt="Core" width="180"></td><td><h3><a href="https://github.com/StreetFoodCollection/streetfood-core">StreetFood: Core</a></h3>Shared crops, ingredients and eight cooking devices.<br><strong>1.0.0 — final release preparation</strong></td></tr>
+<tr><td><img src="presentation/mexico-logo.png" alt="Mexico" width="180"></td><td><h3><a href="https://github.com/StreetFoodCollection/streetfood-mexico">StreetFood: Mexico</a></h3>Five dishes, two drinks, regional equipment, outfits and colorful market decorations.<br><strong>1.0.0 — final release preparation</strong></td></tr>
 <tr><td align="center"><strong>Poland</strong></td><td><h3>StreetFood: Poland</h3>Planned regional expansion.</td></tr>
 </table>
 
